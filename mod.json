@@ -1,0 +1,11 @@
+{
+	"geode": "4.6.0",
+	"gd": {
+		"android64": "2.2081"
+	},
+	"version": "v1.0.0",
+	"id": "yourname.verity-textbox",
+	"name": "Verity Textbox",
+	"developer": "dmslarpdynamic",
+	"description": "Adds a crowned smiley button to the creator menu that opens Verity's textbox with a typewriter animation."
+}
